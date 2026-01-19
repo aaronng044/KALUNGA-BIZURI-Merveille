@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>KALUNGA BIZURI Merveille</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:'Times New Roman', Times, serif;
+    background:#f4f6f8;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#000000,#26435e);
+    color:rgb(255, 255, 255);
+    padding:40px 20px;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+    font-size:32px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+
+header p{
+    margin-top:8px;
+    opacity:0.9;
+}
+
+.card{
+    background:white;
+    max-width:900px;
+    margin:30px auto;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== ZIG ZAG ===== */
+.zigzag{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.zigzag.reverse{
+    flex-direction:row-reverse;
+}
+
+.zigzag-image{
+    flex:1;
+    overflow:hidden;
+}
+
+.zigzag-image img{
+    width:100%;
+    border-radius:12px;
+    opacity:0;
+    transform:translateY(30px) scale(0.95);
+    transition:all 0.8s ease;
+}
+
+.zigzag-image img.show{
+    opacity:1;
+    transform:translateY(0) scale(1);
+}
+
+.zigzag-image img:hover{
+    transform:scale(1.08);
+}
+
+.zigzag-text{
+    flex:1;
+}
+
+.zigzag-text h2{
+    color:#2c3e50;
+}
+
+/* TABLEAU */
+.info-table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.info-table th,
+.info-table td{
+    border:2px solid #2c3e50;
+    padding:10px;
+    text-align:center;
+}
+
+.info-table th{
+    background:#a3b21f;
+    color:rgb(3, 2, 2);
+}
+
+.info-table tr:nth-child(even) td{
+    background:#f2f6fa;
+}
+
+.info-table tr:hover td{
+    background:#d6eaf8;
+}
+
+/* CONTACT */
+a{
+    color:#3498db;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+a:hover{
+    text-decoration:underline;
+}
+
+footer{
+    background:#03070b;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .zigzag,
+    .zigzag.reverse{
+        flex-direction:column;
+    }
+    header h1{
+        font-size:24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <!--img src="image/unilu.png" alt="Logo UNILU" style="width:100px; margin-bottom:15px;"-->
+    <img src="image/esi.png" alt="Logo ESI" style="width: 200px;; margin-bottom:15px;">
+    <h1>KALUNGA BIZURI Merveille</h1>
+    <p>Étudiant en Préparatoire C | Génie Electrique</p>
+</header>
+
+<section class="card zigzag">
+    <div class="zigzag-image">
+        <img src="image/profile.jpeg" alt="Photo de Paul">
+    </div>
+    <div class="zigzag-text">
+        <h2>Biographie</h2>
+        <ul>
+            <li><strong>Nom :</strong> KALUNGA</li>
+            <li><strong>Postnom :</strong> BIZURI</li>
+            <li><strong>Prénom :</strong> Merveille</li>
+            <li><strong>Date de naissance :</strong> 09 septembre 2007</li>
+            <li><strong>Lieu :</strong> Lubumbashi</li>
+            <li><strong>Etudes :</strong> l'école primaire j'ai étudié à tuendelee et l'école secondaire j'ai étudié à l'Institut technique saint Grégoire et actuellement je suis à l'esi</li>
+            <li><strong>Promotion :</strong> PRE ESI C</li>
+        </ul>
+    </div>
+</section>
+
+<section class="card zigzag reverse">
+    <div class="zigzag-image">
+        <img src="image/enfance.jpeg" alt="Parcours">
+    </div>
+    <div class="zigzag-text">
+        <h2>Mon enfance</h2>
+        <p>
+            
+Je suis le née de ma famille et depuis
+ mon enfance j'ai toujours su que j'avais 
+ un grand devoir d'être un modèle pour les 
+ autres
+</p>
+    </div>
+</section>
+
+<section class="card zigzag">
+    <div class="zigzag-image">
+        <img src="image/chretienne.jpeg" alt="Vie chrétienne">
+    </div>
+    <div class="zigzag-text">
+        <h2>Ma vie chrétienne</h2>
+        <p>
+            je viens d’une famille chrétienne
+             où j’ai appris à aimer Dieu de tout 
+             mon cœur, de toute mon âme et de 
+             toute ma force. J’ai toujours su que 
+             Dieu avait un plan pour ma vie et je 
+             veux le suivre chaque jour.
+        </p>
+    </div>
+</section>
+
+<section class="card zigzag reverse">
+    <div class="zigzag-image">
+        <img src="image/passion.jpeg" alt="Passions">
+    </div>
+    <div class="zigzag-text">
+        <h2>Passions & Loisirs</h2>
+        <p>
+            Ma passion et d'être un ingénieur spécialisé 
+            en l'électricité et si j'ai choisi c'est domaine
+             premièrement c'est pour prouver aux hommes que la
+              parité excitée sur le plan professionnel
+        </p>
+    </div>
+</section>
+
+<section class="card zigzag reverse">
+    <div class="zigzag-image">
+        <img src="image/profile.jpeg" alt="profile">
+    </div>
+    <div class="zigzag-text">
+        <h2>Mon rêve</h2>
+        <p>
+          c'est de créer une association des 
+           filles qui choisissez d'intégrer le métier 
+           d'ingénieur pour le donner la force, 
+           la confiance et le sens d'autorité car 
+           mon regard est tournée vers l'avenir
+        </p>
+    </div>
+</section>
+
+
+<section class="card">
+    <h2>Tableau d'informations</h2>
+    <table class="info-table">
+        <tr><th>Col 1</th><th>Col 2</th><th>Col 3</th><th>Col 4</th></tr>
+        <tr><td>L1</td><td> </td><td></td><td></td></tr>
+        <tr><td>L2</td><td></td><td></td><td></td></tr>
+        <tr><td>L3</td><td></td><td></td><td></td></tr>
+        <tr><td>L4</td><td></td><td></td><td></td></tr>
+        <tr><td>L5</td><td></td><td></td><td></td></tr>
+        <tr><td>L6</td><td></td><td></td><td></td></tr>
+        <tr><td>L7</td><td></td><td></td><td></td></tr>
+        <tr><td>L8</td><td></td><td></td><td></td></tr>
+        <tr><td>L9</td><td></td><td></td><td></td></tr>
+        <tr><td>L10</td><td></td><td></td><td></td></tr>
+        <tr><td>L11</td><td></td><td></td><td></td></tr>
+        <tr><td>L12</td><td></td><td></td><td></td></tr>
+        <tr><td>L13</td><td></td><td></td><td></td></tr>
+        <tr><td>L14</td><td></td><td></td><td></td></tr>
+        <tr><td>L15</td><td></td><td></td><td></td></tr>
+        <tr><td>L16</td><td></td><td></td><td></td></tr>
+    </table>
+</section>
+
+<section class="card">
+    <h2>Contact</h2>
+    <p>📞📞 +243 995 780 616</p>
+    <p>
+        💬 💬 <a href="https://wa.me/243995780616" target="_blank">
+        Contactez-moi sur WhatsApp</a>
+    </p>
+</section>
+
+<footer>
+    <p>©@ 18/01/2026 – KALUNGA BIZURI Merveille</p>
+</footer>
+
+<script>
+const images = document.querySelectorAll('.zigzag-image img');
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+},{ threshold:0.3 });
+
+images.forEach(img => observer.observe(img));
+</script>
+
+</body>
+</html>
